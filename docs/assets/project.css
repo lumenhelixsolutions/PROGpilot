@@ -1,0 +1,41 @@
+/* PROGpilot — product-specific theme */
+
+:root {
+  --bg-deep: #0F0B12;
+  --bg-surface: #1A1520;
+  --text-primary: #FFFFFF;
+  --text-secondary: #E5E7EB;
+  --accent: #F43F5E;
+  --secondary: #F59E0B;
+  --accent-glow: #F43F5E59;
+  --accent-soft: #F43F5E1A;
+}
+
+.hero-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-visual svg {
+  width: min(55vw, 520px);
+  height: auto;
+  opacity: 0.55;
+}
+
+@media (max-width: 768px) {
+  .hero-visual svg { width: 85vw; opacity: 0.35; }
+}
+
+.tagline::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 10px var(--accent-glow);
+}
+
+.btn-primary { color: #FFFFFF; }
+.stat-value { color: var(--accent); }
+.tagline::before { background: var(--accent); box-shadow: 0 0 14px var(--accent-glow); }
