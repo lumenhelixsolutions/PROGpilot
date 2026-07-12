@@ -1,7 +1,11 @@
 # PROGpilot
 
 <p align="center">
-  <img src="docs/assets/logo.svg" alt="PROGpilot logo" width="160">
+  <img src="docs/assets/hero.svg" alt="PROGpilot header" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/assets/logo.svg" alt="PROGpilot logo" width="120">
 </p>
 
 <h3 align="center">Counter-narrative. Coordinated. Compliant.</h3>
@@ -9,9 +13,9 @@
 <p align="center">A counter-propaganda operations platform for monitoring narratives and coordinating response.</p>
 
 <p align="center">
-  <a href="https://lumenhelixsolutions.github.io/PROGpilot/">Launch Page</a>
+  <a href="https://lumenhelixlab.github.io/PROGpilot/">Launch Page</a>
   <span> · </span>
-  <a href="https://github.com/lumenhelixsolutions/PROGpilot">GitHub</a>
+  <a href="https://github.com/lumenhelixlab/PROGpilot">GitHub</a>
   <span> · </span>
   <a href="https://lumenhelix.com">LumenHelix</a>
 </p>
@@ -31,9 +35,9 @@ PROGpilot is a counter-propaganda and narrative-threat monitoring platform. It g
 ### macOS / Linux
 
 ```bash
-git clone https://github.com/lumenhelixsolutions/PROGpilot.git
+git clone https://github.com/lumenhelixlab/PROGpilot.git
 cd PROGpilot
-git clone https://github.com/lumenhelixsolutions/PROGpilot.git
+git clone https://github.com/LumenHelixLab/PROGpilot.git
 cd PROGpilot
 npm install
 npm run dev
@@ -42,9 +46,9 @@ npm run dev
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/lumenhelixsolutions/PROGpilot.git
+git clone https://github.com/lumenhelixlab/PROGpilot.git
 Set-Location PROGpilot
-git clone https://github.com/lumenhelixsolutions/PROGpilot.git
+git clone https://github.com/LumenHelixLab/PROGpilot.git
 Set-Location PROGpilot
 npm install
 npm run dev
@@ -53,9 +57,9 @@ npm run dev
 ### Windows (Git Bash / WSL)
 
 ```bash
-git clone https://github.com/lumenhelixsolutions/PROGpilot.git
+git clone https://github.com/lumenhelixlab/PROGpilot.git
 cd PROGpilot
-git clone https://github.com/lumenhelixsolutions/PROGpilot.git
+git clone https://github.com/LumenHelixLab/PROGpilot.git
 cd PROGpilot
 npm install
 npm run dev
